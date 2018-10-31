@@ -1,0 +1,4 @@
+The Sonoff RF Bridge is only supporting one protocol with 24 bits.
+The Idea is to write a alternative firmware for the onboard EFM8BB1 chip.
+
+All original commands 0xA0 to 0xA5 are supported!
