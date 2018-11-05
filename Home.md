@@ -4,4 +4,4 @@ The Idea is to write a alternative firmware for the onboard EFM8BB1 chip.
 All original commands 0xA0 to 0xA5 are supported!
 
 - ### [Hardware](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/Hardware)
-- ### [Compile this project](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/Compile this project)
+- ### [Compile this project](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/Compile-this-project)
