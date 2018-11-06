@@ -52,4 +52,7 @@ So the result is 0xC382B0 (b110000111000001010110000), 24 bit of data.
 
 ### B1 to B0 helping tool
 You may use this [BitBucketConverter](https://gist.github.com/gerardovf/15109405e8a53dd075bbe650d70fafc6) tool.  
-[Here](https://github.com/Portisch/RF-Bridge-EFM8BB1/issues/31) you find some information.
+[Here](https://github.com/Portisch/RF-Bridge-EFM8BB1/issues/31) you find some information.  
+  
+##### Or you try my forked version:  
+[BitBucketConverter](https://gist.github.com/Portisch/6dd5d6d20465521d76538a2907ba5e55)
