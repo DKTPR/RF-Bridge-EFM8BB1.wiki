@@ -16,5 +16,6 @@
     * [0xAB](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xAB)
     * [0xB0](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB0)
     * [0xB1](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB1)
+    * [0xC0](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xC0)
   * [Decode 0xB1 sniffed data](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/Decode-0xB1-sniffed-data)
   * [Define new protocol in RF_Protocols.h](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/Define-new-protocol-in-RF_Protocols.h)
