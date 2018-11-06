@@ -72,7 +72,7 @@ BIT0.LOW = 2
 This is calculated by:  
 ```
 BIT0.HIGH = (Bucket 1) / PULSE_TIME ~ 1
-BIT0.LOW = (Bucket 2) / PULSE_TIME ~ 2
+BIT0.LOW = (Bucket 0) / PULSE_TIME ~ 2
 ```
 
 ### BIT1
