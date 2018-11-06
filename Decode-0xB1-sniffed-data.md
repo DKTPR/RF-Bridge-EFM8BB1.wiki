@@ -49,3 +49,7 @@ RF data: 01 01 10 10 10 10 01 01 01 10 10 10 10 10 01 10 01 10 01 01 10 10 10 10
 Binary:  1  1  0  0  0  0  1  1  1  0  0  0  0  0  1  0  1  0  1  1  0  0  0  0
 ```
 So the result is 0xC382B0 (b110000111000001010110000), 24 bit of data.
+
+### B1 to B0 helping tool
+You may use this [BitBucketConverter](https://gist.github.com/gerardovf/15109405e8a53dd075bbe650d70fafc6) tool.  
+[Here](https://github.com/Portisch/RF-Bridge-EFM8BB1/issues/31) you find some information.
