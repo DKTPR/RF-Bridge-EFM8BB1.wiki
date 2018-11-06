@@ -1,4 +1,4 @@
-If you successful sniffed RF data by command [0xB1](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB1) you may be able to decode the signal and to define a new protocol timing in [RF_Protocols.h](https://github.com/Portisch/RF-Bridge-EFM8BB1/blob/master/inc/RF_Protocols.h).  
+If you successful sniffed RF data by command [0xB1](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB1) you may be able to decode the signal and to define a [new protocol](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/Define-new-protocol-in-RF_Protocols.h) timing in [RF_Protocols.h](https://github.com/Portisch/RF-Bridge-EFM8BB1/blob/master/inc/RF_Protocols.h).  
   
 #### Example:
 ##### Direction: EFM8BB1 -> host
