@@ -14,3 +14,4 @@
 | [0xAB](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xAB) | advanced learning timeout |
 | [0xB0](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB0) | bucket transmit |
 | [0xB1](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB1) | bucket sniffing|
+| [0xC0](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xC0) | beep |
