@@ -55,4 +55,6 @@ You may use this [BitBucketConverter](https://gist.github.com/gerardovf/15109405
 [Here](https://github.com/Portisch/RF-Bridge-EFM8BB1/issues/31) you find some information.  
   
 ##### Or you try my forked version:  
-[BitBucketConverter](https://gist.github.com/Portisch/6dd5d6d20465521d76538a2907ba5e55)
+[BitBucketConverter](https://gist.github.com/Portisch/6dd5d6d20465521d76538a2907ba5e55)  
+This version is also drawing a scope of the sniffed data:  
+![oscilloscope](https://github.com/Portisch/RF-Bridge-EFM8BB1/blob/master/doc/oscilloscope.png)
