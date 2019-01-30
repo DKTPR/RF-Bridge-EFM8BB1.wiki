@@ -38,14 +38,14 @@ The longest bucket found is taken as sync bucket and is placed as first bucket n
 The second sync bucket is every time located before or next to the [sync bucket](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/_new#The sync bucket).  
 
 So it have to be one of this nibbles:  
-`381819090818190819090909090819081908181818181818 ->1<- A`  
+`3818190908181908190909090908190819081818181818181 ->A<-`  
 or  
 `3 ->8<- 18190908181908190909090908190819081818181818181A`  
   
 This is protocol dependent and can't be universal translated.  
 
 At this case it would be:  
-`381819090818190819090909090819081908181818181818 ->1<- A`  
+`3818190908181908190909090908190819081818181818181 ->A<-`  
 So the sync buckets are `A3`.  
 The rest of the RF data is the transmitted data.  
 
