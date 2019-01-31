@@ -11,6 +11,6 @@ Hex: `AA AA 04 02 32 FA 80 55`
 | `0xAA` | uart sync init |
 | `0xAA` | uart command |
 | `0x04` | data len |
-| `0x02` | protocol index ([Seamaid_PAR_56_RGB](https://github.com/Portisch/RF-Bridge-EFM8BB1/blob/10b1a874edec343732de2812c5af7c3e68213085/inc/RF_Protocols.h#L133-L149)) |
+| `0x02` | protocol index ([Seamaid_PAR_56_RGB](https://github.com/Portisch/RF-Bridge-EFM8BB1/blob/master/inc/RF_Protocols.h#L95-L104)) |
 | `0x32, 0xFA, 0x80` | 24 bit of data |
 | `0x55` | uart sync end |
