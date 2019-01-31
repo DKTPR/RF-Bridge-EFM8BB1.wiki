@@ -48,7 +48,7 @@ SI_SEGMENT_VARIABLE(PROTOCOL_BIT1(new_protocol)[], static uint8_t, SI_SEG_CODE) 
 ### Find the pulse time
 First the pulse time needs to be found.  
 We do have these 4 buckets from this sniffed data:  
-Hex: `AA B1 04 017C 046A 0BCC 2378 3818190908181908190909090908190819081818181818181A 55`  
+Hex: `AA B1 04 017C 046A 0BCC 2378 3818190908181908190909090908190819081818190909091A 55`  
 ```
 Bucket 0 length: 380µs
 Bucket 1 length: 1130µs
