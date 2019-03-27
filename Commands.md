@@ -10,8 +10,8 @@
 | [0xA7](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xA7) | stop advanced sniffing |
 | [0xA8](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xA8) | advanced transmit |
 | [0xA9](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xA9) | advanced learning |
-| [0xAA](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xAA) | advanced learning ok |
-| [0xAB](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xAB) | advanced learning timeout |
+| [0xAA](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xAA) | advanced learning timeout |
+| [0xAB](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xAB) | advanced learning ok |
 | [0xB0](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB0) | bucket transmit |
 | [0xB1](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xB1) | bucket sniffing|
 | [0xC0](https://github.com/Portisch/RF-Bridge-EFM8BB1/wiki/0xC0) | beep |
